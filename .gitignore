@@ -1,0 +1,12 @@
+# macOS & build artifacts
+.DS_Store
+*.app/
+AppIcon.iconset/
+icon_1024.png
+
+# Secrets & local state (NEVER commit)
+.env
+*.env
+oauth_creds.json
+quota-mode.json
+quota-usage.json
