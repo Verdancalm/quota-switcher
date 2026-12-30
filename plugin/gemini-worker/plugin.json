@@ -1,0 +1,11 @@
+{
+  "name": "gemini-worker",
+  "displayName": "Gemini 额度切换",
+  "version": "1.0.0",
+  "description": "Reads ~/.gemini/quota-mode.json (controlled by the desktop Quota Switcher app) to route suitable tasks to Google's official Gemini API when backup Gemini quota is enabled, or keep all work on Antigravity.",
+  "suggestedPrompts": [
+    "查看当前使用的是反重力额度还是 Gemini 备用额度",
+    "切换到 Gemini 备用额度模式",
+    "切回反重力主力额度模式"
+  ]
+}
