@@ -881,6 +881,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     @objc private func quitApp() {
         NSApp.terminate(nil)
     }
+
+    func applicationWillTerminate(_ notification: Notification) {
+        QuotaManager.shared.mode = .antigravity
+        QuotaManager.shared.saveState()
+    }
 }
 
 let app = NSApplication.shared
